@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: test-backend-container
-        image: 329683880496.dkr.ecr.ap-southeast-2.amazonaws.com/12-23-repo:59214f4
+        image: 329683880496.dkr.ecr.ap-southeast-2.amazonaws.com/12-23-repo:5fae4b7
         ports:
         - containerPort: 8000
         imagePullPolicy: Always
