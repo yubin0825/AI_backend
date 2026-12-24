@@ -17,9 +17,9 @@ spec:
       containers:
       - name: test-backend-container
 <<<<<<< HEAD
-        image: 329683880496.dkr.ecr.ap-southeast-2.amazonaws.com/12-23-repo:5fae4b7
+        image: 329683880496.dkr.ecr.ap-southeast-2.amazonaws.com/1224-repo:c5268f9
 =======
-        image: 329683880496.dkr.ecr.ap-southeast-2.amazonaws.com/1224-repo:59214f4
+        image: 329683880496.dkr.ecr.ap-southeast-2.amazonaws.com/1224-repo:c5268f9
 >>>>>>> cdcf1a0 (123)
         ports:
         - containerPort: 8000
